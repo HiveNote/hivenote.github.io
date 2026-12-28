@@ -50,19 +50,18 @@ App으로 공유(File)하시면, 암기루프에서 읽을 수 있습니다.(Jso
 색상별/즐겨찾기 구분 듣기 가능  
 
 # [계정 및 데이터 삭제 안내]  
-본 앱은 별도의 자체 서버에 사용자 정보를 저장하지 않습니다.  
-사용자가 구글 드라이브 백업 기능을 위해 연동한 구글 계정 정보 및 백업 데이터는 다음의 방법으로 직접 삭제하실 수 있습니다.  
+본 앱은 사용자의 정보를 저장하지 않습니다.  
+구글 드라이브 백업 기능을 위해 연동한 구글 계정 정보 및 백업 데이터는 다음의 방법으로 직접 삭제하실 수 있습니다.  
 i. 구글 계정 설정 -> 보안 -> 계정 액세스 권한이 있는 제3자 앱 -> '암기루프 GoodRoutine' 선택 후 [액세스 권한 삭제]  
 ii. 구글 드라이브 -> 설정 -> 앱 관리 -> '암기루프 GoodRoutine' 선택 후 [숨겨진 앱 데이터 삭제]  
 
 <img width="480" height="300" alt="layout" src="https://github.com/user-attachments/assets/c889d256-99af-4185-932a-712cbec87cac" />  
 
-<img width="562" height="562" alt="공유하기2" src="https://github.com/user-attachments/assets/ca4f5c93-4465-45cd-895c-a5a3edbd5534" />  
+<img width="562" height="562" alt="공유하기2" src="https://github.com/user-attachments/assets/ca4f5c93-4465-45cd-895c-a5a3edbd5534" />   
 
-<img width="562" height="562" alt="셀프테스트" src="https://github.com/user-attachments/assets/d6617052-744b-4438-bf10-9c3272185b05" />  
+<img width="562" height="562" alt="셀프테스트" src="https://github.com/user-attachments/assets/d6617052-744b-4438-bf10-9c3272185b05" />   
 
-<img width="460" height="690" alt="20261228_update" src="https://github.com/user-attachments/assets/9232110f-adb8-48a4-84dc-000f92e27676" />   
-
+<img width="460" height="690" alt="20261228_update" src="https://github.com/user-attachments/assets/9232110f-adb8-48a4-84dc-000f92e27676" />    
   
 <img width="269" height="600" alt="암기루프_PlayStore_01" src="https://github.com/user-attachments/assets/cbadb19e-f000-49db-9b53-a7e4ce82b189" />
 <img width="269" height="600" alt="암기루프_PlayStore_02" src="https://github.com/user-attachments/assets/317d33c5-dce5-4a78-ab29-1edfca18877a" />
