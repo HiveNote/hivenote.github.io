@@ -68,6 +68,9 @@ ii. 구글 드라이브 -> 설정 -> 앱 관리 -> '암기루프 GoodRoutine' �
 ## 최신 업데이트 설명  
 <img width="460" height="690" alt="20261228_update" src="https://github.com/user-attachments/assets/9232110f-adb8-48a4-84dc-000f92e27676" />    
 
+## 공유 자료실과 TTS 엔진 선택  
+<img width="460" height="690" alt="20261228_public" src="https://github.com/user-attachments/assets/4f90de89-2738-4e8a-aadf-6d756ad50e1b" />  
+
 ## 앱 기능 소개  
 <img width="269" height="600" alt="암기루프_PlayStore_01" src="https://github.com/user-attachments/assets/cbadb19e-f000-49db-9b53-a7e4ce82b189" />
 <img width="269" height="600" alt="암기루프_PlayStore_02" src="https://github.com/user-attachments/assets/317d33c5-dce5-4a78-ab29-1edfca18877a" />
