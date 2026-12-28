@@ -56,19 +56,19 @@ App으로 공유(File)하시면, 암기루프에서 읽을 수 있습니다.(Jso
 i. 구글 계정 설정 -> 보안 -> 계정 액세스 권한이 있는 제3자 앱 -> '암기루프 GoodRoutine' 선택 후 [액세스 권한 삭제]  
 ii. 구글 드라이브 -> 설정 -> 앱 관리 -> '암기루프 GoodRoutine' 선택 후 [숨겨진 앱 데이터 삭제]  
 
-# 앱 활용 흐름  
+## 앱 활용 흐름  
 <img width="480" height="300" alt="layout" src="https://github.com/user-attachments/assets/c889d256-99af-4185-932a-712cbec87cac" />  
 
-# 자료 공유 하기  
+## 자료 공유 하기  
 <img width="562" height="562" alt="공유하기2" src="https://github.com/user-attachments/assets/ca4f5c93-4465-45cd-895c-a5a3edbd5534" />   
 
-# 자기 주도 학습을 위한 셀프 테스트  
+## 자기 주도 학습을 위한 셀프 테스트  
 <img width="562" height="562" alt="셀프테스트" src="https://github.com/user-attachments/assets/d6617052-744b-4438-bf10-9c3272185b05" />   
 
-# 최신 업데이트 설명  
+## 최신 업데이트 설명  
 <img width="460" height="690" alt="20261228_update" src="https://github.com/user-attachments/assets/9232110f-adb8-48a4-84dc-000f92e27676" />    
 
-# 앱 기능 소개 예시  
+## 앱 기능 소개  
 <img width="269" height="600" alt="암기루프_PlayStore_01" src="https://github.com/user-attachments/assets/cbadb19e-f000-49db-9b53-a7e4ce82b189" />
 <img width="269" height="600" alt="암기루프_PlayStore_02" src="https://github.com/user-attachments/assets/317d33c5-dce5-4a78-ab29-1edfca18877a" />
 <img width="269" height="600" alt="암기루프_PlayStore_03" src="https://github.com/user-attachments/assets/0fbe4018-3e64-4ff2-9c3c-14f43110440a" />
